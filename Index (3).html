@@ -1,0 +1,450 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saylani Web & Mobile App Development (HTML5)</title>
+  <style>
+    /* Default: sirf Home dikhega */
+    .page {
+      display: none;
+    }
+    #home {
+      display: block;
+    }
+
+    /* Jab kisi hash link (#about, #gallery, etc.) par click ho to wo page khulay */
+    .page:target {
+      display: block;
+    }
+
+    /* Jab koi aur page :target ho to #home chhup jaye */
+    body:has(.page:target) #home:not(:target) {
+      display: none;
+    }
+
+    /* JS active class support */
+    .page.show-page {
+      display: block;
+    }
+    body.js-nav #home:not(.show-page) {
+      display: none;
+    }
+
+    nav table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    nav td {
+      border: 1px solid #000;
+      padding: 8px;
+      text-align: center;
+    }
+    .center-text {
+      text-align: center;
+    }
+    .form-box {
+      width: 280px;
+      margin: 0 auto;
+    }
+    .gallery-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HTML5 Header & Navigation -->
+  <header>
+    <nav aria-label="Main Navigation">
+      <table>
+        <tr>
+          <td><img src="saylani-logo.png" alt="Saylani Logo" height="32"></td>
+          <td><a href="#home" data-page="home">Home</a></td>
+          <td><a href="#about" data-page="about">About</a></td>
+          <td><a href="#gallery" data-page="gallery">Gallery</a></td>
+          <td><a href="#media" data-page="media">Media</a></td>
+          <td><a href="#contact" data-page="contact">Contact</a></td>
+          <td><a href="#login" data-page="login">Login</a></td>
+          <td><a href="#register" data-page="register">Register</a></td>
+        </tr>
+      </table>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME PAGE -->
+    <section id="home" class="page">
+      <h1>Home page</h1>
+      <hr>
+
+      <article>
+        <h2>Headings</h2>
+        <h1>I'm learning Web and Mobile App Development.</h1>
+        <h2>I'm learning Web and Mobile App Development.</h2>
+        <h3>I'm learning Web and Mobile App Development.</h3>
+        <h4>I'm learning Web and Mobile App Development.</h4>
+        <h5>I'm learning Web and Mobile App Development.</h5>
+        <h6>I'm learning Web and Mobile App Development.</h6>
+      </article>
+      <hr>
+
+      <article>
+        <h2>Paragraph</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur perspiciatis temporibus
+          labore iste a tempora placeat cumque atque ipsam quidem? Sed omnis suscipit voluptates
+          perspiciatis? Minima facere error officiis temporibus.
+        </p>
+      </article>
+      <hr>
+
+      <article>
+        <h2>Lists</h2>
+        <h3>Order List</h3>
+        <ol>
+          <li>List item 1</li>
+          <li>List item 2</li>
+          <li>List item 3</li>
+          <li>List item 4</li>
+          <li>List item 5</li>
+        </ol>
+
+        <h3>Unordered List</h3>
+        <ul>
+          <li>List item 1</li>
+          <li>List item 2</li>
+          <li>List item 3</li>
+          <li>List item 4</li>
+          <li>List item 5</li>
+        </ul>
+
+        <h3>Definition List</h3>
+        <dl>
+          <dt>Mango</dt>
+          <dd>
+            The mango fruit is roughly oval in shape, with uneven sides. The fruit is a drupe, with an
+            outer flesh surrounding a stone. The flesh is soft and bright yellow-orange in color. The skin
+            of the fruit is yellow-green to red.
+          </dd>
+          <dt>Apple</dt>
+          <dd>
+            The apple is a pome (fleshy) fruit, in which the ripened ovary and surrounding tissue both
+            become fleshy and edible. When harvested, apples are usually roundish, 5–10 cm (2–4 inches)
+            in diameter, and some shade of red, green, or yellow in colour; they vary in size, shape, and
+            acidity depending on the variety.
+          </dd>
+          <dt>Grapes</dt>
+          <dd>
+            Grapes are fleshy, rounded fruits that grow in clusters made up of many fruits of greenish,
+            yellowish or purple skin. The pulp is juicy and sweet, and it contain several seeds or pips.
+            It is a well-known fruit; it is eaten raw, although it is mainly used for making wine.
+          </dd>
+        </dl>
+      </article>
+    </section>
+
+    <!-- 2. ABOUT PAGE -->
+    <section id="about" class="page">
+      <h1>About page</h1>
+      <hr>
+
+      <article>
+        <h2>Company/Organization Name</h2>
+        <p>
+          A brief description of your company/organization. Lorem ipsum dolor sit amet consectetur
+          adipisicing elit. Ab voluptatum accusamus ipsa quos quisquam. Iusto doloribus quidem numquam
+          dolorem consequatur totam accusantium praesentium error, sunt nisi porro, odit, omnis amet?
+        </p>
+      </article>
+      <hr>
+
+      <article>
+        <h2>Chairman Message</h2>
+        <p>Assalam-o-Alaikum</p>
+        <p>
+          Who is it that would loan Allah a goodly loan so He may multiply it for him many times over?
+          (Surat Baqara, Verse 245)
+        </p>
+        <p>
+          Allah encourages believers to give Qarz-e-Hasana and spend generously to support the needy,
+          reminding us that wealth is a trust from Allah and that helping those who are hungry or in
+          need brings reward, protection, and accountability before Him.
+        </p>
+        <p>
+          Our organization strives to serve humanity in accordance with the Quran and Sunnah through
+          zakat, charity, and community welfare, and invites everyone to take part in supporting those
+          in need.
+        </p>
+        <p>
+          <strong>Owner Name</strong><br>
+          <strong>Company/Organization Name</strong>
+        </p>
+      </article>
+    </section>
+
+    <!-- 3. GALLERY PAGE -->
+    <section id="gallery" class="page">
+      <h1>Gallery page</h1>
+      <hr>
+
+      <table border="1" style="width: 100%; border-collapse: collapse;">
+        <tr>
+          <td style="padding: 4px;"><h1>H</h1></td>
+        </tr>
+      </table>
+      <br>
+      <table border="1" style="border-collapse: collapse;">
+        <tr>
+          <td style="padding: 4px;">H</td>
+          <td style="padding: 4px;">Heading</td>
+        </tr>
+      </table>
+      <br>
+
+      <div class="gallery-grid">
+        <img src="gallery-1.jpg" alt="Lake and mountain view" width="180" height="140">
+        <img src="gallery-2.jpg" alt="Green valley waterfall" width="180" height="140">
+        <img src="gallery-3.jpg" alt="Mountain lake reflection" width="180" height="140">
+        <img src="gallery-4.jpg" alt="River and mountain sunset" width="180" height="140">
+        <img src="gallery-5.jpg" alt="Twilight mountain lake" width="180" height="140">
+        <img src="gallery-6.jpg" alt="Starry night sky over trees" width="180" height="140">
+      </div>
+      <hr>
+
+      <article>
+        <h2>HTML5: Figure and Figure Caption</h2>
+        <p><code>&lt;figure&gt;&lt;/figure&gt;</code></p>
+        <p>
+          Images often come with captions. HTML5 introduced a new element to group images and their
+          captions together so they stay associated. You can place more than one image inside a
+          <code>&lt;figure&gt;</code> element if they share the same caption.
+        </p>
+
+        <p><code>&lt;figcaption&gt;&lt;/figcaption&gt;</code></p>
+        <p>
+          The <code>&lt;figcaption&gt;</code> element lets authors add a caption to an image inside a
+          <code>&lt;figure&gt;</code>. Older browsers that do not recognize HTML5 elements simply ignore
+          the wrapper tags and display their contents.
+        </p>
+
+        <figure>
+          <img src="gallery-1.jpg" alt="Lake and mountain view" width="180" height="140">
+          <figcaption>This image is wonderful. The caption is in the figcaption tags.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="gallery-2.jpg" alt="Green valley waterfall" width="180" height="140">
+          <figcaption>This is a second image. The caption is in the figcaption tags.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- 4. MEDIA PAGE -->
+    <section id="media" class="page">
+      <h1>Media page</h1>
+      <hr>
+
+      <div class="center-text">
+        <h2>Audio</h2>
+        <audio controls>
+          <source src="sample-audio.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+      <hr>
+
+      <div class="center-text">
+        <h2>Video</h2>
+        <video width="640" height="360" controls>
+          <source src="sample-video.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT PAGE -->
+    <section id="contact" class="page">
+      <div class="center-text">
+        <h1>Contact page</h1>
+        <hr>
+
+        <h2>How Can We Help?</h2>
+        <p>We will be happy to help you. Fill out the form and we will get back to you shortly.</p>
+        <hr>
+
+        <form action="#" method="post">
+          <p>
+            <label for="contact-name">Name *:</label>
+            <input type="text" id="contact-name" name="name" placeholder="Full Name *" required>
+          </p>
+          <p>
+            <label for="contact-email">Email:</label>
+            <input type="email" id="contact-email" name="email" placeholder="Email">
+          </p>
+          <p>
+            <label for="contact-subject">Subject *:</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Subject *" required>
+          </p>
+          <p>
+            <textarea name="message" rows="12" cols="45" placeholder="Your Question / Query / Message *" required></textarea>
+          </p>
+          <p>
+            <button type="submit">Send Message</button>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. LOGIN PAGE -->
+    <section id="login" class="page">
+      <h1 class="center-text">Login page</h1>
+      <hr>
+
+      <h2 class="center-text">Please login to continue</h2>
+      <hr>
+
+      <div class="form-box">
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Login</legend>
+            <p>
+              <label for="login-email">Email:</label><br>
+              <input type="email" id="login-email" name="email" placeholder="Email" required>
+            </p>
+            <p>
+              <label for="login-password">Password:</label><br>
+              <input type="password" id="login-password" name="password" placeholder="Password" required>
+            </p>
+            <p>
+              <button type="submit">Login</button>
+            </p>
+            <p>
+              <a href="#register" data-page="register">Not a user?</a>
+            </p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. REGISTER PAGE -->
+    <section id="register" class="page">
+      <h1 class="center-text">Register page</h1>
+      <hr>
+
+      <h2 class="center-text">Please register to continue</h2>
+      <p class="center-text">All the fields are required.</p>
+      <hr>
+
+      <div class="form-box">
+        <form action="#" method="post" enctype="multipart/form-data">
+          <fieldset>
+            <legend>Register</legend>
+            <p>
+              <label for="full-name">Full Name:</label><br>
+              <input type="text" id="full-name" name="full_name" placeholder="Full Name" required>
+            </p>
+            <p>
+              <label for="reg-email">Email:</label><br>
+              <input type="email" id="reg-email" name="email" placeholder="Email" required>
+            </p>
+            <p>
+              <label for="reg-password">Password:</label><br>
+              <input type="password" id="reg-password" name="password" placeholder="Password" required>
+            </p>
+            <p>
+              <span>Gender:</span><br>
+              <label><input type="radio" name="gender" value="male" required> Male</label>
+              <label><input type="radio" name="gender" value="female"> Female</label>
+            </p>
+            <p>
+              <span>Hobbies:</span><br>
+              <label><input type="checkbox" name="hobbies" value="music" checked> Music</label>
+              <label><input type="checkbox" name="hobbies" value="art"> Art</label>
+              <label><input type="checkbox" name="hobbies" value="painting"> Painting</label>
+            </p>
+            <p>
+              <label for="country">Country:</label><br>
+              <select id="country" name="country" required>
+                <option value="Pakistan" selected>Pakistan</option>
+                <option value="India">India</option>
+                <option value="United Arab Emirates">United Arab Emirates</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="United States">United States</option>
+              </select>
+            </p>
+            <p>
+              <label for="dob">DOB:</label><br>
+              <input type="date" id="dob" name="dob" required>
+            </p>
+            <p>
+              <label for="photo">Upload your photo:</label><br>
+              <input type="file" id="photo" name="photo" accept="image/*" required>
+            </p>
+            <p>
+              <button type="submit">Register</button>
+            </p>
+            <p>
+              <a href="#login" data-page="login">Already a user?</a>
+            </p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p class="center-text">Copyright &copy; 2022. All rights reserved.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var pages = document.querySelectorAll('.page');
+      var links = document.querySelectorAll('a[data-page]');
+
+      function showSection(id) {
+        document.body.classList.add('js-nav');
+        for (var i = 0; i < pages.length; i++) {
+          pages[i].classList.remove('show-page');
+        }
+        var el = document.getElementById(id);
+        if (el) {
+          el.classList.add('show-page');
+        }
+      }
+
+      for (var j = 0; j < links.length; j++) {
+        links[j].addEventListener('click', function (e) {
+          var targetId = this.getAttribute('data-page');
+          if (targetId) {
+            e.preventDefault();
+            showSection(targetId);
+            window.location.hash = targetId;
+          }
+        });
+      }
+
+      window.addEventListener('hashchange', function () {
+        var hashId = window.location.hash.replace('#', '');
+        if (hashId) {
+          showSection(hashId);
+        }
+      });
+
+      var initialHash = window.location.hash.replace('#', '');
+      if (initialHash) {
+        showSection(initialHash);
+      }
+    })();
+  </script>
+</body>
+</html>
+</pre>
+        </body>
+    </html>
